@@ -1,6 +1,6 @@
 <p align="center">
 	<a href="https://doorsgame.wiki/wiki/DOORS_Wiki" target="_blank">
-		<img src="assets/logo.png" alt="DOORS Wiki" width="420">
+		<img src="assets/Site-logo.png" alt="DOORS Wiki" width="420">
 	</a>
 </p>
 
